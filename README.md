@@ -25,8 +25,7 @@ This repository preserves an original video titled **《離散速學》排列組
 ```text
 .
 ├── README.md
-├── ORIGINAL_FILE_MANIFEST.tsv
-├── PUBLICATION_NOTES.md
+├── LICENSE  
 ├── media/
 ├── assets/
 ```
